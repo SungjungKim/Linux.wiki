@@ -374,3 +374,9 @@ DNS
 
  따라서 이러한 시스템 호출에 sockaddr_in 구조체 (또는 sockaddr_un 구조체)에 대한 포인터를 매개변수로 전달할 때는 먼저 sockaddr 구조체에 대한 포인터로 형 변환을 해서 전달해야 한다.
 
+ 호스트 바이트 순서(host byte order)로 된 데이터를 네트워크 통신에서 사용되는 네트워크 바이트 순서(network byte order)로 변환하기 위한 함수
+
+     - htonl() : long int 를 호스트 바이트 순서에서 네트워크 바이트 순서로 변환
+     - htons() : short int 를 호스트 바이트 순서에서 네트워크 바이트 순서로 변환
+     - ntohl() : long int 를 네트워크 바이트 순서에서 호스트 바이트 순서로 변환
+     - ntohs() : short int 를 네트워크 바이트 순서에서 호스트 바이트 순서로 변환
