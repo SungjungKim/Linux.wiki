@@ -73,23 +73,23 @@
  쉘 스크립트는 유닉스 명령어들의 집합이므로, 유닉스 명령어에 대해서 어느 정도의 숙지가 필요하다. 이러한 명령어들은 주로 파일과 문자열을 편집하기 위해서 쓰여진다. 이러한 명령어들 중 자주 쓰이는 명령어들을 정리했다.
 
      echo “some text”          # some text 를 화면에 출력한다.
-     wc -l file          # 파일의 라인 수
+     wc -l file               # 파일의 라인 수
      cp sourcefile destfile          # sourcefile을 destfile로 복사
      mv oldname newname          # 파일 이름을 바꾸거나 파일을 이동
-     rm file          # 파일 지우기
-     grep ‘pattern’ file          # 파일에서 pattern의 문자열 찾기
-     cub -b colnum file          # 파일에서 문자열을 컬럼 단위로 잘라서 보여줌
-     cat file.txt          # file.txt를 표준출력(stdout) 시킴
-     file somefile          # somefile의 파일 타입 알아내기
-     read var          # 입력값을 변수명 var에 대입
+     rm file                    # 파일 지우기
+     grep ‘pattern’ file         # 파일에서 pattern의 문자열 찾기
+     cub -b colnum file         # 파일에서 문자열을 컬럼 단위로 잘라서 보여줌
+     cat file.txt              # file.txt를 표준출력(stdout) 시킴
+     file somefile            # somefile의 파일 타입 알아내기
+     read var               # 입력값을 변수명 var에 대입
      sort file.txt          # file.txt를 라인 단위로 정렬
-     uniq          # 파일에서 중복되는 문자열을 제거
-     tee          # 표준출력되는 정보를 파일로 쓰기
+     uniq                    # 파일에서 중복되는 문자열을 제거
+     tee                    # 표준출력되는 정보를 파일로 쓰기
      basename file          # 디렉토리명을 제외한 파일의 실제이름을 반환
      dirname file          # 파일 이름을 제외한 디렉토리의 이름을 반환
      head file          # 파일의 처음 몇 라인을 출력
      tail file          # 파일의 마지막 몇 라인을 출력
-     sed          # 정규 표현에 의한 문자열의 검색 및 치환에 사용
+     sed               # 정규 표현에 의한 문자열의 검색 및 치환에 사용
 
 
 ### pipes & redirection
