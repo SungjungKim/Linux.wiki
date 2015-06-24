@@ -1,5 +1,3 @@
-https://wiki.kldp.org/Translations/html/Shell_Programming-KLDP/
-
 ### 시작
  리눅스에는 매우 다양한 여러 종류의 쉘이 존재하는데, 여기서는 bash(bourne again shell)을 사용하겠다. 이유는 가장 널리 사용되고 배우기 쉽기 때문이다. 쉘 프로그래밍을 하기 위해서는 nedit, kedit, emasc, vi 등의 문자 편집기가 필요하다. 마음에 드는 아무 편집기나 사용하도록 하자. 쉘 프로그램의 첫번째 라인은 아래와 같은 라인을 포함해야 한다.
 
